@@ -1,0 +1,3 @@
+{"file": ".trellis/workflow.md", "reason": "Review future changes against the documented workflow-state block contract and phase routing."}
+{"file": ".trellis/config.yaml", "reason": "Verify future artifact_roles additions stay project-shared and do not contain secrets or per-machine paths."}
+{"file": ".trellis/tasks/05-28-jasonliao-workflow-adoption/prd.md", "reason": "Use the PRD acceptance criteria as the review checklist for subsequent implementation work."}

@@ -1,0 +1,3 @@
+{"file": ".trellis/workflow.md", "reason": "Authoritative Trellis workflow contract and workflow-state breadcrumb source for future implementation."}
+{"file": ".trellis/config.yaml", "reason": "Shared team configuration surface for the proposed artifact_roles contract."}
+{"file": ".trellis/tasks/05-28-jasonliao-workflow-adoption/prd.md", "reason": "Product requirements, naming policy, heavy workflow routing, artifact role contract, and acceptance criteria."}

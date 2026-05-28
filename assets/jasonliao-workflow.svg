@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111"/>
+    </marker>
+    <style>
+      .bg { fill: #fff; }
+      .box { fill: #fff; stroke: #111; stroke-width: 2; }
+      .note { fill: #fff; stroke: #111; stroke-width: 2; stroke-dasharray: 7 5; }
+      .text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #111; }
+      .small { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #111; }
+      .tiny { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #111; }
+      .label { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #111; }
+      .arrow { stroke: #111; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .line { stroke: #111; stroke-width: 2; fill: none; }
+      .dash { stroke: #111; stroke-width: 2; stroke-dasharray: 7 5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1536" height="1024"/>
+
+  <!-- Top notes -->
+  <rect class="note" x="20" y="20" width="210" height="96" rx="10"/>
+  <text class="small" x="125" y="52" text-anchor="middle">Hook 注入</text>
+  <text class="small" x="125" y="78" text-anchor="middle">workflow state</text>
+  <text class="small" x="125" y="104" text-anchor="middle">artifact roles</text>
+
+  <rect class="note" x="1012" y="20" width="292" height="88" rx="10"/>
+  <text class="small" x="1158" y="52" text-anchor="middle">官方约束</text>
+  <text class="tiny" x="1158" y="78" text-anchor="middle">workflow.md 是流程真相源</text>
+  <text class="tiny" x="1158" y="100" text-anchor="middle">hook 只解析 breadcrumb</text>
+
+  <!-- Entry -->
+  <rect class="box" x="25" y="165" width="130" height="64" rx="9"/>
+  <text class="small" x="90" y="192" text-anchor="middle">1. 需求</text>
+  <text class="small" x="90" y="217" text-anchor="middle">进入会话</text>
+
+  <path class="arrow" d="M125 116 L125 160"/>
+
+  <polygon class="box" points="265,132 365,198 265,264 165,198"/>
+  <text class="small" x="265" y="190" text-anchor="middle">2. 是否需要</text>
+  <text class="small" x="265" y="216" text-anchor="middle">创建任务?</text>
+  <path class="arrow" d="M155 198 L160 198"/>
+
+  <rect class="box" x="215" y="310" width="110" height="58" rx="8"/>
+  <text class="small" x="270" y="346" text-anchor="middle">结束</text>
+  <text class="label" x="192" y="292" text-anchor="middle">否</text>
+  <path class="arrow" d="M265 264 L265 305"/>
+
+  <text class="label" x="390" y="187">是</text>
+  <rect class="box" x="410" y="165" width="135" height="64" rx="9"/>
+  <text class="small" x="477" y="192" text-anchor="middle">3. task.py</text>
+  <text class="small" x="477" y="217" text-anchor="middle">create</text>
+  <path class="arrow" d="M365 198 L405 198"/>
+
+  <polygon class="box" points="690,132 810,198 690,264 570,198"/>
+  <text class="small" x="690" y="190" text-anchor="middle">4. 任务类型</text>
+  <text class="small" x="690" y="216" text-anchor="middle">轻 / 重?</text>
+  <path class="arrow" d="M545 198 L565 198"/>
+
+  <!-- Light lane -->
+  <text class="label" x="820" y="150">轻流程: Trellis 原生</text>
+  <rect class="box" x="840" y="165" width="145" height="64" rx="9"/>
+  <text class="small" x="912" y="192" text-anchor="middle">5A. trellis-</text>
+  <text class="small" x="912" y="217" text-anchor="middle">brainstorm</text>
+  <rect class="box" x="1025" y="165" width="130" height="64" rx="9"/>
+  <text class="small" x="1090" y="192" text-anchor="middle">6A. task.py</text>
+  <text class="small" x="1090" y="217" text-anchor="middle">start</text>
+  <rect class="box" x="1195" y="165" width="145" height="64" rx="9"/>
+  <text class="small" x="1268" y="192" text-anchor="middle">7A. implement</text>
+  <text class="small" x="1268" y="217" text-anchor="middle">+ check</text>
+  <path class="arrow" d="M810 198 L835 198"/>
+  <path class="arrow" d="M985 198 L1020 198"/>
+  <path class="arrow" d="M1155 198 L1190 198"/>
+
+  <rect class="note" x="845" y="250" width="330" height="82" rx="10"/>
+  <text class="tiny" x="1010" y="282" text-anchor="middle">适用: 小修、明确 bug、低风险局部改动</text>
+  <text class="tiny" x="1010" y="306" text-anchor="middle">产物: task.json + prd.md + jsonl</text>
+
+  <!-- Heavy lane -->
+  <text class="label" x="60" y="434">重流程: JasonLiao complex feature</text>
+  <rect class="box" x="25" y="465" width="155" height="70" rx="9"/>
+  <text class="small" x="102" y="493" text-anchor="middle">5B. jasonliao-</text>
+  <text class="small" x="102" y="520" text-anchor="middle">product-def</text>
+
+  <rect class="box" x="218" y="465" width="155" height="70" rx="9"/>
+  <text class="small" x="295" y="493" text-anchor="middle">6B. jasonliao-</text>
+  <text class="small" x="295" y="520" text-anchor="middle">brainstorm</text>
+
+  <rect class="box" x="411" y="465" width="155" height="70" rx="9"/>
+  <text class="small" x="488" y="493" text-anchor="middle">7B. jasonliao-</text>
+  <text class="small" x="488" y="520" text-anchor="middle">plan</text>
+
+  <rect class="box" x="604" y="465" width="138" height="70" rx="9"/>
+  <text class="small" x="673" y="493" text-anchor="middle">8B. task.py</text>
+  <text class="small" x="673" y="520" text-anchor="middle">start</text>
+
+  <rect class="box" x="780" y="465" width="160" height="70" rx="9"/>
+  <text class="small" x="860" y="493" text-anchor="middle">9B. implement</text>
+  <text class="small" x="860" y="520" text-anchor="middle">+ trellis-check</text>
+
+  <path class="arrow" d="M690 264 C690 360 102 360 102 460"/>
+  <path class="arrow" d="M180 500 L213 500"/>
+  <path class="arrow" d="M373 500 L406 500"/>
+  <path class="arrow" d="M566 500 L599 500"/>
+  <path class="arrow" d="M742 500 L775 500"/>
+
+  <rect class="note" x="26" y="570" width="360" height="104" rx="10"/>
+  <text class="small" x="206" y="600" text-anchor="middle">规划 / 交付物要求</text>
+  <text class="tiny" x="206" y="628" text-anchor="middle">product-definition.md + prd.md</text>
+  <text class="tiny" x="206" y="652" text-anchor="middle">design.md + implementation-plan.md</text>
+
+  <rect class="note" x="426" y="570" width="366" height="104" rx="10"/>
+  <text class="small" x="609" y="600" text-anchor="middle">artifact role contract</text>
+  <text class="tiny" x="609" y="628" text-anchor="middle">knowledge_base 默认 .trellis/spec/</text>
+  <text class="tiny" x="609" y="652" text-anchor="middle">skills 不硬编码项目路径</text>
+
+  <!-- Review gate -->
+  <rect class="box" x="975" y="430" width="290" height="250" rx="10"/>
+  <text class="small" x="1120" y="462" text-anchor="middle">10B. in_review 质量门禁</text>
+  <rect class="box" x="1000" y="485" width="240" height="46" rx="7"/>
+  <text class="tiny" x="1120" y="513" text-anchor="middle">jasonliao-review: correctness</text>
+  <rect class="box" x="1000" y="545" width="240" height="46" rx="7"/>
+  <text class="tiny" x="1120" y="573" text-anchor="middle">architecture / security / tests</text>
+  <rect class="box" x="1000" y="605" width="240" height="46" rx="7"/>
+  <text class="tiny" x="1120" y="633" text-anchor="middle">max 5 rounds, blocker first</text>
+  <path class="arrow" d="M940 500 L970 500"/>
+
+  <rect class="note" x="1288" y="430" width="220" height="145" rx="10"/>
+  <text class="tiny" x="1398" y="462" text-anchor="middle">未通过: 回到实现</text>
+  <text class="tiny" x="1398" y="487" text-anchor="middle">通过: 进入人工测试</text>
+  <path class="dash" d="M1000 650 C900 750 805 690 835 540"/>
+
+  <!-- Human test -->
+  <rect class="box" x="930" y="745" width="280" height="92" rx="10"/>
+  <text class="small" x="1070" y="778" text-anchor="middle">11B. in_test</text>
+  <text class="small" x="1070" y="805" text-anchor="middle">jasonliao-test SOP</text>
+  <text class="tiny" x="1070" y="828" text-anchor="middle">human-only steps stay pending</text>
+  <path class="arrow" d="M1120 680 L1120 740"/>
+
+  <rect class="note" x="1228" y="730" width="280" height="122" rx="10"/>
+  <text class="tiny" x="1368" y="762" text-anchor="middle">test-sop/scope.md</text>
+  <text class="tiny" x="1368" y="786" text-anchor="middle">test-sop/checklist.md</text>
+  <text class="tiny" x="1368" y="810" text-anchor="middle">execution-log.md + findings.md</text>
+  <path class="arrow" d="M1210 790 L1223 790"/>
+
+  <!-- Finish lane -->
+  <rect class="box" x="95" y="875" width="170" height="70" rx="9"/>
+  <text class="small" x="180" y="903" text-anchor="middle">12. jasonliao-</text>
+  <text class="small" x="180" y="930" text-anchor="middle">compound</text>
+
+  <rect class="box" x="335" y="875" width="170" height="70" rx="9"/>
+  <text class="small" x="420" y="903" text-anchor="middle">13. trellis-</text>
+  <text class="small" x="420" y="930" text-anchor="middle">update-spec</text>
+
+  <rect class="box" x="575" y="875" width="150" height="70" rx="9"/>
+  <text class="small" x="650" y="903" text-anchor="middle">14. commit</text>
+  <text class="small" x="650" y="930" text-anchor="middle">work</text>
+
+  <rect class="box" x="795" y="875" width="170" height="70" rx="9"/>
+  <text class="small" x="880" y="903" text-anchor="middle">15. build / test</text>
+  <text class="small" x="880" y="930" text-anchor="middle">release check</text>
+
+  <rect class="box" x="1045" y="875" width="220" height="70" rx="9"/>
+  <text class="small" x="1155" y="903" text-anchor="middle">16. /trellis:</text>
+  <text class="small" x="1155" y="930" text-anchor="middle">finish-work</text>
+
+  <path class="arrow" d="M1268 229 C1268 820 180 820 180 870"/>
+  <path class="arrow" d="M1070 837 C1070 858 180 858 180 870"/>
+  <path class="arrow" d="M265 910 L330 910"/>
+  <path class="arrow" d="M505 910 L570 910"/>
+  <path class="arrow" d="M725 910 L790 910"/>
+  <path class="arrow" d="M965 910 L1040 910"/>
+
+  <rect class="note" x="1010" y="960" width="310" height="42" rx="8"/>
+  <text class="tiny" x="1165" y="987" text-anchor="middle">完成后归档 task, 记录 workspace journal</text>
+</svg>

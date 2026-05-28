@@ -1,0 +1,42 @@
+{
+  "id": "jasonliao-workflow-adoption",
+  "name": "jasonliao-workflow-adoption",
+  "title": "Adopt JasonLiao heavy workflow into douchouchou-trellis",
+  "description": "Plan the internal Trellis fork rename, JasonLiao heavy workflow, artifact role contract, and workflow diagram.",
+  "status": "in_review",
+  "dev_type": "docs",
+  "scope": "workflow",
+  "package": null,
+  "priority": "P2",
+  "creator": "jason_liao",
+  "assignee": "jason_liao",
+  "createdAt": "2026-05-28",
+  "completedAt": null,
+  "branch": "lwj_dev",
+  "base_branch": "main",
+  "worktree_path": null,
+  "commit": null,
+  "pr_url": null,
+  "subtasks": [],
+  "children": [],
+  "parent": null,
+  "relatedFiles": [
+    ".trellis/tasks/05-28-jasonliao-workflow-adoption/prd.md",
+    ".trellis/tasks/05-28-jasonliao-workflow-adoption/implement.jsonl",
+    ".trellis/tasks/05-28-jasonliao-workflow-adoption/check.jsonl",
+    "assets/jasonliao-workflow.svg",
+    "assets/jasonliao-workflow.png"
+  ],
+  "notes": "PRD and workflow diagram are ready for review. Do not finish/archive this task yet.",
+  "meta": {
+    "workflow": "jasonliao-heavy",
+    "artifactRolesVersion": 1,
+    "sourceDocs": [
+      "https://docs.trytrellis.app/",
+      "https://docs.trytrellis.app/beta/advanced/custom-workflow",
+      "https://docs.trytrellis.app/beta/advanced/custom-skills",
+      "https://docs.trytrellis.app/beta/advanced/configuration",
+      "https://docs.trytrellis.app/beta/start/everyday-use"
+    ]
+  }
+}
